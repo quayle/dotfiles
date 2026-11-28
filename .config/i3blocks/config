@@ -33,6 +33,11 @@ label=GH:
 interval=30
 command=~/.config/i3blocks/blocks/github
 
+[4m]
+label=4m:
+interval=60
+command=~/.config/i3blocks/blocks/4m
+
 # Volume indicator
 #
 # The first parameter sets the step (and units to display)
