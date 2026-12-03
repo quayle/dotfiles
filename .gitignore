@@ -1,2 +1,4 @@
 .config/gh/hosts.yml
 *~
+.newsboat/cache.db
+.newsboat/history.cmdline
