@@ -62,4 +62,6 @@ then
     export MINIKUBE_IN_STYLE=false
 fi
 
+eval "$(direnv hook zsh)"
+
 alias youtube-mp3='youtube-dl --extract-audio --audio-format mp3'
