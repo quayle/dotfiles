@@ -2,3 +2,5 @@
 *~
 .newsboat/cache.db
 .newsboat/history.cmdline
+.cargo/*
+!.cargo/env
