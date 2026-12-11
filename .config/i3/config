@@ -32,6 +32,7 @@ bindsym Mod1+Control+l exec i3lock -c 181818
 # NetworkManager is the most popular way to manage wireless networks on Linux,
 # and nm-applet is a desktop environment-independent system tray GUI for it.
 exec --no-startup-id nm-applet
+# exec --no-startup-id dbus-launch nm-applet
 
 # Redshift - night light
 exec --no-startup-id redshift
