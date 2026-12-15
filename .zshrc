@@ -20,15 +20,20 @@ prompt fade blue
 
 # Display current branch in RPROMPT
 function current_branch {
-if git rev-parse --git-dir > /dev/null 2>&1; then
-  : # This is a valid git repository (but the current working
-    # directory may not be the top level.
-    # Check the output of the git rev-parse command if you care)
+    is_git_dir=`git rev-parse --is-inside-work-tree`
+    if [[ "x$is_git_dir" = "xtrue" ]]; then
+      : # This is a valid git repository (but the current working
+        # directory may not be the top level.
+        # Check the output of the git rev-parse command if you care)
 
-    echo '(' `git rev-parse --abbrev-ref HEAD` ')'
-else 
-  : # this is not a git repository
-fi
+        if test -n "$(git rev-list -n1 --all)"; then
+            echo '(' `git rev-parse --abbrev-ref HEAD` ')'
+        else
+            echo "(empty git repo)"
+        fi
+    else
+      : # this is not a git repository
+    fi
 } 
 
 RPROMPT='$(current_branch)'
