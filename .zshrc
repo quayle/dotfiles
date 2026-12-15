@@ -20,8 +20,7 @@ prompt fade blue
 
 # Display current branch in RPROMPT
 function current_branch {
-    is_git_dir=`git rev-parse --is-inside-work-tree`
-    if [[ "x$is_git_dir" = "xtrue" ]]; then
+    if git rev-parse --is-inside-work-tree > /dev/null 2>&1 ; then
       : # This is a valid git repository (but the current working
         # directory may not be the top level.
         # Check the output of the git rev-parse command if you care)
