@@ -15,7 +15,7 @@ return require('packer').startup(function(use)
 
   use "blazkowolf/gruber-darker.nvim"
 
-  use('nvim-treesitter/nvim-treesitter', {run =  ':TSUpdate'} )
+  --use('nvim-treesitter/nvim-treesitter', {run =  ':TSUpdate'} )
   --use('nvim-treesitter/playground')
   use('mbbill/undotree')
   use('sindrets/diffview.nvim')
