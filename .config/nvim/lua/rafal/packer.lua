@@ -19,6 +19,7 @@ return require('packer').startup(function(use)
   --use('nvim-treesitter/playground')
   use('mbbill/undotree')
   use('sindrets/diffview.nvim')
+  use{'mg979/vim-visual-multi', branch = 'master'}
 
   use {
 	  "ThePrimeagen/harpoon",
