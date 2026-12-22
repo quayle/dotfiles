@@ -1,5 +1,6 @@
-.config/gh/hosts.yml
 *~
+.config/gh/hosts.yml
+.config/i3blocks/blocks/*.conf
 .newsboat/cache.db
 .newsboat/history.cmdline
 .cargo/*
